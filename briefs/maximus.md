@@ -14,6 +14,9 @@ Read briefs/login.local.md: it holds that account's e-mail and password, or says
 - With an account: on the welcome screen choose "Continue with email", sign in with it,
   and finish any onboarding steps the account still shows. Then test the signed-in app.
   The account is shared with other testers: if it is already set up, carry on from there.
+- Right after sign-in a red "meet maximus." card may appear. Its "Join the pack" button only
+  starts profile setup (name, handle, goals): it does NOT join a Wolf Pack, so tap it and finish
+  setup with a short test name. Use "sign out" only if you are stuck.
 - Without one: test as a guest ("Try a run without an account"), and, only if your goal
   says to create an account, try sign-up ONCE with `success+<persona>@simulator.amazonses.com`.
   Sign-up is protected by a bot check that emulators often fail, and it needs an e-mail code
