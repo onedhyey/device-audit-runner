@@ -21,8 +21,8 @@ Read briefs/login.local.md: it holds that account's e-mail and password, or says
   says to create an account, try sign-up ONCE with `success+<persona>@simulator.amazonses.com`.
   Sign-up is protected by a bot check that emulators often fail, and it needs an e-mail code
   you cannot receive: if it stops there, note how the app explains it and move on.
-- Never write the password into report.md or findings.json, and never change the account's
-  e-mail, password, name or photo.
+- Never write the password into report.md or findings.json. Outside that first setup, never
+  change the account's e-mail, password, name or photo.
 
 ## Rules (the app talks to a LIVE backend with real users)
 - Do not post, share, publish, comment, react or upload anything. Do not join, create or
