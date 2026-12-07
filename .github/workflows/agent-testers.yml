@@ -322,6 +322,10 @@ jobs:
           sudo iptables -I OUTPUT -m owner --gid-owner noinet ! -o lo -j REJECT
           sudo ip6tables -I OUTPUT -m owner --gid-owner noinet ! -o lo -j REJECT
 
+      - name: Test login (from a secret, never committed)
+        env: { TEST_ACCOUNTS: "${{ secrets.MAXIMUS_TEST_ACCOUNTS }}", PERSONA: "${{ matrix.persona }}" }
+        run: python3 scripts/login_file.py
+
       - name: Emulator + agent
         uses: reactivecircus/android-emulator-runner@v2
         env:
@@ -451,6 +455,10 @@ jobs:
           BUG_REPORT: ${{ inputs.bug_report }}
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
         run: bash scripts/bug_report.sh
+
+      - name: Test login (from a secret, never committed)
+        env: { TEST_ACCOUNTS: "${{ secrets.MAXIMUS_TEST_ACCOUNTS }}", PERSONA: "${{ matrix.persona }}" }
+        run: python3 scripts/login_file.py
 
       - name: Agent
         env:
